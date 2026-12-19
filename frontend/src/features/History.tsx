@@ -16,7 +16,7 @@ export const cost = (usage: Usage | null) => (usage?.cost_usd === undefined || u
 export function Overview() {
   const query = useQuery({ queryKey: [...runsKey, "overview"], queryFn: () => api<Run[]>("/research?limit=6") });
   return <>
-    <PageHeading eyebrow="Research studio" title="Overview" description="Pick up a research session or start a new investigation."
+    <PageHeading eyebrow="Technical research studio" title="Overview" description="Resume an investigation or start a new technology analysis."
       actions={<Button asChild><Link to="/new"><Plus size={17} />New research</Link></Button>} />
     <div className="overview-grid">
       <section className="panel overview-composer"><span className="section-icon"><Telescope size={22} /></span><h2>What would you like to investigate?</h2>

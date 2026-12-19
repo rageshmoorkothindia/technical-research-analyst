@@ -1,4 +1,4 @@
-# Research Workbench
+# Technical Research Analyst
 
 An agentic AI research and report generation system built with FastAPI, React, LangGraph and SQLite. It generates research plans, runs specialized analysts in parallel, collects and verifies evidence, and exports cited reports in Markdown, PDF and DOCX.
 
@@ -40,7 +40,7 @@ On Windows PowerShell, use `npm.cmd` if PowerShell blocks the npm script.
 
 The generated `*.egg-info/` package metadata is ignored by Git.
 
-Open http://127.0.0.1:8000/ or http://127.0.0.1:8000/app/ for the React Workbench, or http://127.0.0.1:8000/docs for the API. The original forms are available as a fallback when the frontend has not been built. For development with automatic reload:
+Open http://127.0.0.1:8000/ or http://127.0.0.1:8000/app/ for the React Technical Research Analyst workspace, or http://127.0.0.1:8000/docs for the API. The original forms are available as a fallback when the frontend has not been built. For development with automatic reload:
 
 ```sh
 uv run --no-project uvicorn research_and_analyst.api.main:app --reload

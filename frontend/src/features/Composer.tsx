@@ -12,9 +12,9 @@ import { usePreferences } from "../stores/preferences";
 import { modes, researchTitle, type Configuration, type Mode, type Project, type Run } from "../types";
 
 export const prompts = [
-  "Compare congestion pricing outcomes in major cities",
-  "How are cities adapting their infrastructure to extreme heat?",
-  "Compare retrieval strategies for enterprise knowledge bases",
+  "Compare vector, hybrid, and graph retrieval for enterprise knowledge systems",
+  "Evaluate the operational trade-offs of on-premises versus managed Kubernetes",
+  "Assess emerging security risks in agentic AI systems and proposed mitigations",
 ];
 const modeDetails = {
   quick: { icon: Zap, title: "Quick", detail: "A focused evidence scan" },
@@ -64,7 +64,7 @@ export function Composer() {
     onError: (error) => toast.error(error.message) });
 
   return <>
-    <PageHeading eyebrow="Research studio" title="Start a research session" description="Set the question and depth. Review the proposed plan before the analysts start." />
+    <PageHeading eyebrow="Technical research studio" title="Design a research investigation" description="Define the technology decision, evidence standards, and review depth." />
     <div className="composer-layout">
       <div>
         <form className="panel composer" onSubmit={form.handleSubmit((data) => create.mutate(data))}>

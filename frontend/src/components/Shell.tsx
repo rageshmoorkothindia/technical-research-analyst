@@ -61,7 +61,7 @@ export function Shell({ username }: { username: string }) {
     <a className="skip-link" href="#workspace">Skip to workspace</a>
     {mobileOpen && <button className="mobile-scrim" aria-label="Close navigation" onClick={closeOnMobile} />}
     <aside className="sidebar" aria-label="Workspace navigation">
-      <Link className="brand" to="/" onClick={closeOnMobile}><span className="brand-icon"><FlaskConical size={17} /></span><span>Research <strong>Workbench</strong></span></Link>
+      <Link className="brand" to="/" onClick={closeOnMobile}><span className="brand-icon"><FlaskConical size={17} /></span><span>Technical <strong>Research Analyst</strong></span></Link>
       <Button asChild className="new-button"><Link to="/new" onClick={closeOnMobile}><Plus size={18} /><span>New research</span></Link></Button>
       <nav aria-label="Workspace" className="nav-list">{nav.map(({ path, label, icon: Icon }) => <NavLink end key={path} to={path} title={label}
         onClick={closeOnMobile}><Icon size={17} /><span>{label}</span></NavLink>)}</nav>

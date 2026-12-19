@@ -56,13 +56,13 @@ export function Auth() {
     show(!visible);
   }
   return <div className="auth-grid">
-    <aside className="auth-identity"><div className="brand"><span className="brand-icon"><FlaskConical size={18} /></span>Research Workbench</div>
-      <div><h1>Research that you can trace.</h1><p>Plan the investigation, inspect the evidence, and turn findings into a report.</p></div>
-      <div className="auth-chain"><span>Research plan</span><ArrowRight size={15} /><span>Evidence</span><ArrowRight size={15} /><span>Report</span></div>
+    <aside className="auth-identity"><div className="brand"><span className="brand-icon"><FlaskConical size={18} /></span>Technical Research Analyst</div>
+      <div><h1>Investigate technology. Trace every conclusion.</h1><p>Frame technical questions, compare evidence, verify claims, and produce decision-ready research reports.</p></div>
+      <div className="auth-chain"><span>Research design</span><ArrowRight size={15} /><span>Verified evidence</span><ArrowRight size={15} /><span>Analysis</span></div>
     </aside>
     <main className="auth-main">
-      <div className="auth-card"><h2>{registering ? "Create your account" : "Sign in to Workbench"}</h2>
-        <p>{registering ? "Set up your research workspace." : "Open your research workspace."}</p>
+      <div className="auth-card"><h2>{registering ? "Create your account" : "Sign in to Technical Research Analyst"}</h2>
+        <p>{registering ? "Set up your technical research workspace." : "Open your technical research workspace."}</p>
         {location.state?.expired && <div className="notice" role="status">Your session expired. Sign in to continue.</div>}
         <form onSubmit={submit} noValidate>
           <label htmlFor="username">Username</label><input id="username" name="username" autoComplete="username"

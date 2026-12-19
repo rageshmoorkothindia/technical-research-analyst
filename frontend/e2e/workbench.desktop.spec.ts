@@ -4,7 +4,7 @@ test("real login, configuration, approval, evidence and final download", async (
   const errors: string[] = [];
   page.on("pageerror", error => errors.push(error.message));
   await page.goto("/app/history");
-  await expect(page.getByRole("heading", { name: "Sign in to Workbench" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Sign in to Technical Research Analyst" })).toBeVisible();
   await page.getByRole("link", { name: "Create an account" }).click();
   await expect(page.getByRole("heading", { name: "Create your account" })).toBeVisible();
   const username = "desktop_" + Date.now();
@@ -19,7 +19,7 @@ test("real login, configuration, approval, evidence and final download", async (
   await expect(page.getByRole("heading", { name: "Research history" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "No matching sessions" })).toBeVisible();
   await page.getByRole("banner").getByRole("button", { name: "Sign out", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Sign in to Workbench" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Sign in to Technical Research Analyst" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Create an account" })).toBeVisible();
   await page.getByLabel("Username").fill(username);
   await page.getByLabel("Password", { exact: true }).fill("workbench-password");

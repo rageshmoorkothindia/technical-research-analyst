@@ -60,7 +60,7 @@ def create_app(
             if sessions is None:
                 app.state.sessions.kw["bind"].dispose()
 
-    app = FastAPI(title="Research Report Generator", lifespan=lifespan)
+    app = FastAPI(title="Technical Research Analyst", lifespan=lifespan)
     frontend = ROOT / "frontend" / "dist"
     app.state.frontend_available = (frontend / "index.html").is_file()
     app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
